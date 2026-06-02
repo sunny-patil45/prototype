@@ -1,0 +1,1564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tirth Electrical Services - Digital Management System</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo-container">
+                <div class="logo">
+                    <div class="logo-icon"></div>
+                </div>
+                <div class="logo-text">
+                    <div class="logo-title">Tirth Electrical & Services</div>
+                    <div class="logo-subtitle">Jalgaon</div>
+                </div>
+            </div>
+
+            <nav class="nav-menu">
+                <button class="nav-item active" data-page="dashboard">
+                    <i class="fas fa-grid-2"></i>
+                    <span>Dashboard</span>
+                </button>
+                <button class="nav-item" data-page="projects">
+                    <i class="fas fa-briefcase"></i>
+                    <span>Projects</span>
+                </button>
+                <button class="nav-item" data-page="billing">
+                    <i class="fas fa-file-invoice"></i>
+                    <span>Billing & Invoicing</span>
+                </button>
+                <button class="nav-item" data-page="accounts">
+                    <i class="fas fa-wallet"></i>
+                    <span>Accounts & Finance</span>
+                </button>
+                <button class="nav-item" data-page="expenses">
+                    <i class="fas fa-receipt"></i>
+                    <span>Expenses</span>
+                </button>
+                <button class="nav-item" data-page="inventory">
+                    <i class="fas fa-box"></i>
+                    <span>Inventory</span>
+                </button>
+                <button class="nav-item" data-page="labour">
+                    <i class="fas fa-users"></i>
+                    <span>Labour & HR</span>
+                </button>
+                <button class="nav-item" data-page="dailywork">
+                    <i class="fas fa-clipboard-list"></i>
+                    <span>Daily Work</span>
+                </button>
+                <button class="nav-item" data-page="users">
+                    <i class="fas fa-gear"></i>
+                    <span>Users</span>
+                </button>
+            </nav>
+
+            <div class="user-profile">
+                <div class="user-avatar">AU</div>
+                <div class="user-info">
+                    <div class="user-name">Admin User</div>
+                    <div class="user-email">admin@tirth-electrical...</div>
+                </div>
+                <button class="settings-btn">
+                    <i class="fas fa-gear"></i>
+                </button>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="header">
+                <div class="header-left">
+                    <h1 class="page-title">Dashboard</h1>
+                    <p class="page-subtitle">Manage your electrical contracting operations.</p>
+                </div>
+                <div class="header-right">
+                    <button class="notification-btn">
+                        <i class="fas fa-bell"></i>
+                        <span class="notification-badge"></span>
+                    </button>
+                    <button class="quick-action-btn">Quick Action</button>
+                </div>
+            </header>
+
+            <!-- Dashboard Content -->
+            <div class="dashboard-content" id="dashboardContent">
+                <!-- Metrics Grid -->
+                <div class="metrics-grid">
+                    <div class="metric-card">
+                        <div class="metric-header">
+                            <span class="metric-title">Total Revenue</span>
+                            <div class="metric-icon bg-amber">
+                                <i class="fas fa-indian-rupee-sign"></i>
+                            </div>
+                        </div>
+                        <div class="metric-value">₹0</div>
+                        <div class="metric-change positive">
+                            <i class="fas fa-arrow-trend-up"></i>
+                            <span>+12.5%</span>
+                            <span class="period">vs last month</span>
+                        </div>
+                    </div>
+
+                    <div class="metric-card">
+                        <div class="metric-header">
+                            <span class="metric-title">Active Projects</span>
+                            <div class="metric-icon bg-blue">
+                                <i class="fas fa-briefcase"></i>
+                            </div>
+                        </div>
+                        <div class="metric-value">0</div>
+                        <div class="metric-change positive">
+                            <i class="fas fa-arrow-trend-up"></i>
+                            <span>+2</span>
+                            <span class="period">vs last month</span>
+                        </div>
+                    </div>
+
+                    <div class="metric-card">
+                        <div class="metric-header">
+                            <span class="metric-title">Outstanding Payments</span>
+                            <div class="metric-icon bg-amber">
+                                <i class="fas fa-triangle-exclamation"></i>
+                            </div>
+                        </div>
+                        <div class="metric-value">₹0</div>
+                        <div class="metric-change negative">
+                            <i class="fas fa-arrow-trend-down"></i>
+                            <span>-5.2%</span>
+                            <span class="period">vs last month</span>
+                        </div>
+                    </div>
+
+                    <div class="metric-card">
+                        <div class="metric-header">
+                            <span class="metric-title">Total Workers</span>
+                            <div class="metric-icon bg-purple">
+                                <i class="fas fa-users"></i>
+                            </div>
+                        </div>
+                        <div class="metric-value">0</div>
+                        <div class="metric-change positive">
+                            <i class="fas fa-arrow-trend-up"></i>
+                            <span>+18</span>
+                            <span class="period">vs last month</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Charts Section -->
+                <div class="charts-section">
+                    <div class="chart-container revenue-chart">
+                        <div class="chart-header">
+                            <i class="fas fa-arrow-trend-up chart-icon"></i>
+                            <h3>Revenue vs Expenses (YTD)</h3>
+                        </div>
+                        <div class="chart-area">
+                            <div class="chart-y-axis">
+                                <span>₹0.04k</span>
+                                <span>₹0.03k</span>
+                                <span>₹0.02k</span>
+                                <span>₹0.01k</span>
+                                <span>₹0k</span>
+                            </div>
+                            <div class="chart-canvas">
+                                <div class="chart-grid"></div>
+                                <div class="chart-x-axis">
+                                    <span>Jan</span>
+                                    <span>Feb</span>
+                                    <span>Mar</span>
+                                    <span>Apr</span>
+                                    <span>May</span>
+                                    <span>Jun</span>
+                                    <span>Jul</span>
+                                    <span>Aug</span>
+                                    <span>Sep</span>
+                                    <span>Oct</span>
+                                    <span>Nov</span>
+                                    <span>Dec</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="chart-legend">
+                            <div class="legend-item">
+                                <span class="legend-dot revenue"></span>
+                                <span>Revenue</span>
+                            </div>
+                            <div class="legend-item">
+                                <span class="legend-dot expenses"></span>
+                                <span>Expenses</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="chart-container project-status">
+                        <h3>Project Status</h3>
+                        <div class="status-list">
+                            <div class="status-item">
+                                <div class="status-label">
+                                    <span class="status-dot blue"></span>
+                                    <span>Planning:</span>
+                                </div>
+                                <span class="status-value">1</span>
+                            </div>
+                            <div class="status-item">
+                                <div class="status-label">
+                                    <span class="status-dot green"></span>
+                                    <span>Active:</span>
+                                </div>
+                                <span class="status-value">0</span>
+                            </div>
+                            <div class="status-item">
+                                <div class="status-label">
+                                    <span class="status-dot purple"></span>
+                                    <span>On Hold:</span>
+                                </div>
+                                <span class="status-value">0</span>
+                            </div>
+                            <div class="status-item">
+                                <div class="status-label">
+                                    <span class="status-dot emerald"></span>
+                                    <span>Completed:</span>
+                                </div>
+                                <span class="status-value">0</span>
+                            </div>
+                            <div class="status-item">
+                                <div class="status-label">
+                                    <span class="status-dot gray"></span>
+                                    <span>Cancelled:</span>
+                                </div>
+                                <span class="status-value">0</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Alerts Section -->
+                <div class="alerts-section">
+                    <div class="alert-card">
+                        <div class="alert-content">
+                            <div class="alert-icon bg-amber">
+                                <i class="fas fa-box"></i>
+                            </div>
+                            <div class="alert-text">
+                                <h4>Low Stock Alert</h4>
+                                <p>0 items require restocking</p>
+                            </div>
+                        </div>
+                        <a href="#" class="alert-link">
+                            View Inventory
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                    <div class="alert-card">
+                        <div class="alert-content">
+                            <div class="alert-icon bg-amber">
+                                <i class="fas fa-file-invoice"></i>
+                            </div>
+                            <div class="alert-text">
+                                <h4>Pending Invoices</h4>
+                                <p>0 invoices await approval</p>
+                            </div>
+                        </div>
+                        <a href="#" class="alert-link">
+                            View Billing
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Footer -->
+            </div>
+
+            <!-- Labour & HR Page -->
+            <div class="labour-page" id="labourContent" style="display: none;">
+                <div class="billing-topbar">
+                    <div>
+                        <p class="section-label">Labour & HR</p>
+                        <h2>Manage site workers, daily wagers, and assignments.</h2>
+                        <p class="section-description">Track worker categories, daily wages, site assignments, and employment status from one clean panel.</p>
+                    </div>
+                    <button class="primary-btn" id="addWorkerBtn">Add Worker</button>
+                </div>
+
+                <div class="billing-summary-grid labour-summary-grid">
+                    <div class="summary-card">
+                        <span class="summary-label">Total Workers</span>
+                        <strong>5</strong>
+                        <span class="summary-meta">Active labour and HR roster</span>
+                    </div>
+                    <div class="summary-card">
+                        <span class="summary-label">Active Sites</span>
+                        <strong>3</strong>
+                        <span class="summary-meta">Assigned electrical site teams</span>
+                    </div>
+                    <div class="summary-card">
+                        <span class="summary-label">Average Wage</span>
+                        <strong>₹1,310</strong>
+                        <span class="summary-meta">Daily average for active workers</span>
+                    </div>
+                    <div class="summary-card">
+                        <span class="summary-label">Worker Type</span>
+                        <strong>Own / Contractor</strong>
+                        <span class="summary-meta">Managed in one place</span>
+                    </div>
+                </div>
+
+                <div class="workers-card">
+                    <div class="workers-header">
+                        <div>
+                            <h3>Worker List</h3>
+                            <p>View worker details organized by role, site, wage, and status.</p>
+                        </div>
+                    </div>
+                    <div class="table-scroll">
+                        <table class="workers-table" id="workersTable">
+                            <thead>
+                                <tr>
+                                    <th>Name</th>
+                                    <th>Category</th>
+                                    <th>Phone</th>
+                                    <th>Type</th>
+                                    <th>Current Site</th>
+                                    <th>Daily Wage</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Suresh Yadav</td>
+                                    <td>Electrician</td>
+                                    <td>9876543210</td>
+                                    <td><span class="type-pill own">Own</span></td>
+                                    <td>Mumbai Airport Terminal 3 Electrical</td>
+                                    <td>₹850</td>
+                                    <td><span class="status-pill active">Active</span></td>
+                                </tr>
+                                <tr>
+                                    <td>Ramu Chauhan</td>
+                                    <td>Helper</td>
+                                    <td>9765432109</td>
+                                    <td><span class="type-pill own">Own</span></td>
+                                    <td>Mumbai Airport Terminal 3 Electrical</td>
+                                    <td>₹500</td>
+                                    <td><span class="status-pill active">Active</span></td>
+                                </tr>
+                                <tr>
+                                    <td>Prakash Nair</td>
+                                    <td>Supervisor</td>
+                                    <td>9654321098</td>
+                                    <td><span class="type-pill own">Own</span></td>
+                                    <td>Thane IT Park - Floor Wiring</td>
+                                    <td>₹1,200</td>
+                                    <td><span class="status-pill active">Active</span></td>
+                                </tr>
+                                <tr>
+                                    <td>Vijay Contractor Pvt</td>
+                                    <td>Contractor</td>
+                                    <td>9543210987</td>
+                                    <td><span class="type-pill contractor">Contractor</span></td>
+                                    <td>Pune Residential Complex - Block A</td>
+                                    <td>₹2,500</td>
+                                    <td><span class="status-pill active">Active</span></td>
+                                </tr>
+                                <tr>
+                                    <td>Anand Singh</td>
+                                    <td>Engineer</td>
+                                    <td>9432109876</td>
+                                    <td><span class="type-pill own">Own</span></td>
+                                    <td>Thane IT Park - Floor Wiring</td>
+                                    <td>₹1,500</td>
+                                    <td><span class="status-pill active">Active</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p class="labour-note">Use Add Worker to include new labour or HR team members instantly.</p>
+                </div>
+            </div>
+
+            <div class="modal-overlay" id="workerModal">
+                <div class="modal-card">
+                    <div class="modal-header">
+                        <div>
+                            <p class="section-label">New Worker</p>
+                            <h3 class="modal-title">Add worker details</h3>
+                        </div>
+                        <button class="modal-close" id="workerModalClose">×</button>
+                    </div>
+                    <form class="modal-form" id="workerForm">
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="workerName">Name</label>
+                                <input type="text" id="workerName" name="workerName" placeholder="Suresh Yadav">
+                            </div>
+                            <div class="form-group">
+                                <label for="workerCategory">Category</label>
+                                <input type="text" id="workerCategory" name="workerCategory" placeholder="Electrician">
+                            </div>
+                            <div class="form-group">
+                                <label for="workerPhone">Phone</label>
+                                <input type="tel" id="workerPhone" name="workerPhone" placeholder="9876543210">
+                            </div>
+                            <div class="form-group">
+                                <label for="workerType">Type</label>
+                                <select id="workerType" name="workerType">
+                                    <option value="Own">Own</option>
+                                    <option value="Contractor">Contractor</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="workerSite">Current Site</label>
+                                <input type="text" id="workerSite" name="workerSite" placeholder="Mumbai Airport Terminal 3 Electrical">
+                            </div>
+                            <div class="form-group">
+                                <label for="workerWage">Daily Wage</label>
+                                <input type="number" id="workerWage" name="workerWage" placeholder="850">
+                            </div>
+                            <div class="form-group">
+                                <label for="workerStatus">Status</label>
+                                <select id="workerStatus" name="workerStatus">
+                                    <option value="Active">Active</option>
+                                    <option value="Inactive">Inactive</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="modal-actions">
+                            <button type="button" class="secondary-btn" id="workerModalCancel">Cancel</button>
+                            <button type="submit" class="primary-btn">Add Worker</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <div class="modal-overlay" id="logWorkModal">
+                <div class="modal-card">
+                    <div class="modal-header">
+                        <div>
+                            <p class="section-label">Submit Daily Work Log</p>
+                            <h3 class="modal-title">Submit Daily Work Log</h3>
+                        </div>
+                        <button class="modal-close" id="logWorkModalClose">×</button>
+                    </div>
+                    <form class="modal-form" id="logWorkForm">
+                        <div class="form-grid">
+                            <div class="form-group full-width">
+                                <label for="reportProject">Project</label>
+                                <select id="reportProject" name="reportProject">
+                                    <option value="">Select project</option>
+                                    <option value="Mumbai Airport Terminal 3 Electrical">Mumbai Airport Terminal 3 Electrical</option>
+                                    <option value="Thane IT Park - Floor Wiring">Thane IT Park - Floor Wiring</option>
+                                    <option value="Pune Residential Complex - Block A">Pune Residential Complex - Block A</option>
+                                </select>
+                            </div>
+                            <div class="form-group full-width">
+                                <label for="reportWork">Work Description</label>
+                                <textarea id="reportWork" name="reportWork" placeholder="Describe the work executed today"></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label for="reportQty">Quantity Executed</label>
+                                <input type="number" id="reportQty" name="reportQty" placeholder="120">
+                            </div>
+                            <div class="form-group">
+                                <label for="reportUnit">Unit</label>
+                                <input type="text" id="reportUnit" name="reportUnit" placeholder="Meter">
+                            </div>
+                            <div class="form-group">
+                                <label for="reportDate">Date</label>
+                                <input type="date" id="reportDate" name="reportDate">
+                            </div>
+                            <div class="form-group">
+                                <label for="reportSupervisor">Supervisor Name</label>
+                                <input type="text" id="reportSupervisor" name="reportSupervisor" placeholder="Prakash Nair">
+                            </div>
+                            <div class="form-group">
+                                <label for="reportPhone">Phone</label>
+                                <input type="tel" id="reportPhone" name="reportPhone" placeholder="9876543210">
+                            </div>
+                            <div class="form-group">
+                                <label for="reportStatus">Status</label>
+                                <select id="reportStatus" name="reportStatus">
+                                    <option value="Approved">Approved</option>
+                                    <option value="Pending">Pending</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="modal-actions">
+                            <button type="button" class="secondary-btn" id="logWorkModalCancel">Cancel</button>
+                            <button type="submit" class="primary-btn">Submit Report</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <div class="modal-overlay" id="addUserModal" style="display: none;">
+                <div class="modal-card">
+                    <div class="modal-header">
+                        <div>
+                            <p class="section-label">New User</p>
+                            <h3 class="modal-title">Add user details</h3>
+                        </div>
+                        <button class="modal-close" id="addUserModalClose">×</button>
+                    </div>
+                    <form class="modal-form" id="addUserForm">
+                        <div class="form-grid">
+                            <div class="form-group full-width">
+                                <label for="newUserName">Name</label>
+                                <input type="text" id="newUserName" name="newUserName" placeholder="Prakash Nair">
+                            </div>
+                            <div class="form-group full-width">
+                                <label for="newUserEmail">Email</label>
+                                <input type="email" id="newUserEmail" name="newUserEmail" placeholder="prakash@gpm-dms.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="newUserRole">Role</label>
+                                <select id="newUserRole" name="newUserRole">
+                                    <option value="Admin">Admin</option>
+                                    <option value="Accountant">Accountant</option>
+                                    <option value="Site Engineer">Site Engineer</option>
+                                    <option value="Supervisor">Supervisor</option>
+                                    <option value="Client">Client</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="newUserStatus">Status</label>
+                                <select id="newUserStatus" name="newUserStatus">
+                                    <option value="Active">Active</option>
+                                    <option value="Inactive">Inactive</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="newUserLastLogin">Last Login</label>
+                                <input type="date" id="newUserLastLogin" name="newUserLastLogin">
+                            </div>
+                        </div>
+                        <div class="modal-actions">
+                            <button type="button" class="secondary-btn" id="addUserModalCancel">Cancel</button>
+                            <button type="submit" class="primary-btn">Add User</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <div class="dailywork-page" id="dailyworkContent" style="display: none;">
+                <div class="billing-topbar">
+                    <div>
+                        <p class="section-label">Daily Work</p>
+                        <h2>Daily Progress Report (DPR)</h2>
+                        <p class="section-description">Site activity logs, BOQ quantities executed daily.</p>
+                    </div>
+                    <button class="primary-btn" id="logWorkBtn">Log Work</button>
+                </div>
+
+                <div class="billing-summary-grid dailywork-summary-grid">
+                    <div class="summary-card">
+                        <span class="summary-label">Log Entries</span>
+                        <strong>3</strong>
+                        <span class="summary-meta">Recent daily work reports</span>
+                    </div>
+                    <div class="summary-card">
+                        <span class="summary-label">Current Sites</span>
+                        <strong>2</strong>
+                        <span class="summary-meta">Active progress locations</span>
+                    </div>
+                    <div class="summary-card">
+                        <span class="summary-label">Approved Reports</span>
+                        <strong>2</strong>
+                        <span class="summary-meta">Verified progress updates</span>
+                    </div>
+                    <div class="summary-card">
+                        <span class="summary-label">Pending Review</span>
+                        <strong>1</strong>
+                        <span class="summary-meta">Awaiting supervisor approval</span>
+                    </div>
+                </div>
+
+                <div class="dpr-card">
+                    <div class="workers-header">
+                        <div>
+                            <h3>Daily Progress Report</h3>
+                            <p>Review daily logs, executed quantities, supervisors, and status updates.</p>
+                        </div>
+                    </div>
+                    <div class="table-scroll">
+                        <table class="workers-table" id="dprTable">
+                            <thead>
+                                <tr>
+                                    <th>Date</th>
+                                    <th>Project</th>
+                                    <th>Work Executed</th>
+                                    <th>Qty</th>
+                                    <th>Supervisor</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>26 Mar 2026</td>
+                                    <td>Mumbai Airport Terminal 3 Electrical</td>
+                                    <td>HT cable laying from substation to panel room - 120m completed</td>
+                                    <td>120 Meter</td>
+                                    <td>Prakash Nair</td>
+                                    <td><span class="status-pill approved">Approved</span></td>
+                                </tr>
+                                <tr>
+                                    <td>26 Mar 2026</td>
+                                    <td>Thane IT Park - Floor Wiring</td>
+                                    <td>Floor 3 conduit fixing and wire pulling completed</td>
+                                    <td>200 Points</td>
+                                    <td>Anand Singh</td>
+                                    <td><span class="status-pill pending">Pending</span></td>
+                                </tr>
+                                <tr>
+                                    <td>25 Mar 2026</td>
+                                    <td>Mumbai Airport Terminal 3 Electrical</td>
+                                    <td>Panel board installation and bus bar connections in substation</td>
+                                    <td>1 Panel</td>
+                                    <td>Prakash Nair</td>
+                                    <td><span class="status-pill approved">Approved</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Projects Page -->
+            <div class="projects-page" id="projectsContent" style="display: none;">
+                <div class="billing-topbar">
+                    <div>
+                        <p class="section-label">Projects</p>
+                        <h2>Manage ongoing and upcoming electrical contracting projects.</h2>
+                        <p class="section-description">Track project progress, budgets, timelines, and team assignments all in one place.</p>
+                    </div>
+                    <button class="primary-btn" id="newProjectBtn">
+                        <i class="fas fa-plus"></i>
+                        <span class="btn-text">New Project</span>
+                    </button>
+                </div>
+
+                <div class="projects-summary-grid">
+                    <div class="summary-card">
+                        <span class="summary-label">Total Projects</span>
+                        <strong id="totalProjectsCount">0</strong>
+                        <span class="summary-meta">All electrical projects</span>
+                    </div>
+                    <div class="summary-card">
+                        <span class="summary-label">Active Projects</span>
+                        <strong id="activeProjectsCount">0</strong>
+                        <span class="summary-meta">Currently in progress</span>
+                    </div>
+                    <div class="summary-card">
+                        <span class="summary-label">Planned Projects</span>
+                        <strong id="plannedProjectsCount">0</strong>
+                        <span class="summary-meta">Upcoming projects</span>
+                    </div>
+                    <div class="summary-card">
+                        <span class="summary-label">Total Budget</span>
+                        <strong id="totalBudget">₹0</strong>
+                        <span class="summary-meta">Combined project budgets</span>
+                    </div>
+                </div>
+
+                <div class="projects-container">
+                    <div class="projects-header">
+                        <div class="search-box">
+                            <i class="fas fa-search"></i>
+                            <input type="text" id="projectSearchInput" placeholder="Search project by name or client...">
+                        </div>
+                    </div>
+
+                    <div class="projects-list" id="projectsList">
+                        <div class="empty-state" id="emptyState">
+                            <i class="fas fa-briefcase"></i>
+                            <h3>No projects found</h3>
+                            <p>Create a new project to get started.</p>
+                        </div>
+                    </div>
+
+                    <div class="table-scroll" id="projectsTableContainer" style="display: none;">
+                        <table class="projects-table" id="projectsTable">
+                            <thead>
+                                <tr>
+                                    <th>Project Name</th>
+                                    <th>Client Name</th>
+                                    <th>Location</th>
+                                    <th>Budget (₹)</th>
+                                    <th>Start Date</th>
+                                    <th>Manager</th>
+                                    <th>Status</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="projectsTableBody">
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Create New Project Modal -->
+            <div class="modal-overlay" id="createProjectModal">
+                <div class="modal-card">
+                    <div class="modal-header">
+                        <div>
+                            <p class="section-label">New Project</p>
+                            <h3 class="modal-title">Create New Project</h3>
+                        </div>
+                        <button class="modal-close" id="createProjectModalClose">×</button>
+                    </div>
+                    <form class="modal-form" id="createProjectForm">
+                        <div class="form-grid">
+                            <div class="form-group full-width">
+                                <label for="projectName">Project Name <span class="required">*</span></label>
+                                <input type="text" id="projectName" name="projectName" placeholder="e.g., Mumbai Airport Terminal 3" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="clientName">Client Name <span class="required">*</span></label>
+                                <input type="text" id="clientName" name="clientName" placeholder="e.g., Airport Authority" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="projectLocation">Location <span class="required">*</span></label>
+                                <input type="text" id="projectLocation" name="projectLocation" placeholder="e.g., Mumbai, Maharashtra" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="projectBudget">Budget (₹) <span class="required">*</span></label>
+                                <input type="number" id="projectBudget" name="projectBudget" placeholder="e.g., 500000" min="0" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="projectStartDate">Start Date <span class="required">*</span></label>
+                                <input type="date" id="projectStartDate" name="projectStartDate" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="projectManager">Project Manager <span class="required">*</span></label>
+                                <input type="text" id="projectManager" name="projectManager" placeholder="e.g., Prakash Nair" required>
+                            </div>
+                            <div class="form-group full-width">
+                                <label>Initial Status <span class="required">*</span></label>
+                                <div class="radio-group">
+                                    <div class="radio-option">
+                                        <input type="radio" id="statusPlanning" name="projectStatus" value="Planning" checked>
+                                        <label for="statusPlanning" class="radio-label">
+                                            <span class="radio-dot"></span>
+                                            Planning
+                                        </label>
+                                    </div>
+                                    <div class="radio-option">
+                                        <input type="radio" id="statusActive" name="projectStatus" value="Active">
+                                        <label for="statusActive" class="radio-label">
+                                            <span class="radio-dot"></span>
+                                            Active
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="modal-actions">
+                            <button type="button" class="secondary-btn" id="createProjectCancel">Cancel</button>
+                            <button type="submit" class="primary-btn">Create Project</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Billing / Invoicing Page -->
+            <div class="billing-page" id="billingContent" style="display: none;">
+                <div class="billing-topbar">
+                    <div>
+                        <p class="section-label">Billing & Invoicing</p>
+                        <h2>Invoice management</h2>
+                        <p class="section-description">Create invoices, track payment status, and share them with clients.</p>
+                    </div>
+                    <button class="primary-btn">Create Invoice</button>
+                </div>
+
+                <div class="billing-summary-grid">
+                    <div class="summary-card">
+                        <span class="summary-label">Total Invoices</span>
+                        <strong>18</strong>
+                        <span class="summary-meta">4 due this week</span>
+                    </div>
+                    <div class="summary-card">
+                        <span class="summary-label">Paid</span>
+                        <strong>₹125,600</strong>
+                        <span class="summary-meta">12 invoices paid</span>
+                    </div>
+                    <div class="summary-card">
+                        <span class="summary-label">Unpaid</span>
+                        <strong>₹42,300</strong>
+                        <span class="summary-meta">6 invoices pending</span>
+                    </div>
+                    <div class="summary-card">
+                        <span class="summary-label">Overdue</span>
+                        <strong>₹8,900</strong>
+                        <span class="summary-meta">2 overdue invoices</span>
+                    </div>
+                </div>
+
+                <div class="billing-controls">
+                    <label class="search-box">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="Search invoice #, client, or status">
+                    </label>
+                    <div class="billing-filters">
+                        <button class="filter-btn active">All</button>
+                        <button class="filter-btn">Paid</button>
+                        <button class="filter-btn">Unpaid</button>
+                        <button class="filter-btn">Overdue</button>
+                    </div>
+                </div>
+
+                <div class="invoice-table-card">
+                    <div class="invoice-table-header">
+                        <h3>Recent invoices</h3>
+                        <span>Showing the most recent 7 invoices</span>
+                    </div>
+                    <table class="invoice-table">
+                        <thead>
+                            <tr>
+                                <th>Invoice</th>
+                                <th>Client</th>
+                                <th>Due Date</th>
+                                <th>Status</th>
+                                <th>Amount</th>
+                                <th></th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>#INV-0018</strong><span>Electrical fit-out</span></td>
+                                <td>Tirth Builders</td>
+                                <td>Apr 10, 2026</td>
+                                <td><span class="status-pill paid">Paid</span></td>
+                                <td>₹12,800</td>
+                                <td><button class="table-action">View</button></td>
+                            </tr>
+                            <tr>
+                                <td><strong>#INV-0017</strong><span>Residential rewiring</span></td>
+                                <td>Sharma Residence</td>
+                                <td>Apr 14, 2026</td>
+                                <td><span class="status-pill unpaid">Unpaid</span></td>
+                                <td>₹9,450</td>
+                                <td><button class="table-action">View</button></td>
+                            </tr>
+                            <tr>
+                                <td><strong>#INV-0016</strong><span>Lighting installation</span></td>
+                                <td>Kumar Enterprises</td>
+                                <td>Apr 08, 2026</td>
+                                <td><span class="status-pill overdue">Overdue</span></td>
+                                <td>₹16,200</td>
+                                <td><button class="table-action">View</button></td>
+                            </tr>
+                            <tr>
+                                <td><strong>#INV-0015</strong><span>Panel upgrade</span></td>
+                                <td>City Mall</td>
+                                <td>Apr 18, 2026</td>
+                                <td><span class="status-pill unpaid">Unpaid</span></td>
+                                <td>₹22,750</td>
+                                <td><button class="table-action">View</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="invoice-lines-card">
+                    <div class="invoice-table-header">
+                        <h3>Invoice line items</h3>
+                        <span>Item-level details for a sample invoice</span>
+                    </div>
+                    <div class="table-scroll">
+                        <table class="invoice-lines-table">
+                            <thead>
+                                <tr>
+                                    <th>Sr no</th>
+                                    <th>Product name</th>
+                                    <th>HSN / SAC</th>
+                                    <th>Qty</th>
+                                    <th>Unit</th>
+                                    <th>Rate</th>
+                                    <th>Discount %</th>
+                                    <th>Taxable</th>
+                                    <th>GST %</th>
+                                    <th>GST Amount</th>
+                                    <th>Amount</th>
+                                    <th>Total Amount</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>1</td>
+                                    <td>LED Panel Light</td>
+                                    <td>9405</td>
+                                    <td>10</td>
+                                    <td>pcs</td>
+                                    <td>₹1,200</td>
+                                    <td>5%</td>
+                                    <td>₹11,400</td>
+                                    <td>18%</td>
+                                    <td>₹2,052</td>
+                                    <td>₹13,452</td>
+                                    <td>₹13,452</td>
+                                </tr>
+                                <tr>
+                                    <td>2</td>
+                                    <td>Copper Wire</td>
+                                    <td>8544</td>
+                                    <td>50</td>
+                                    <td>m</td>
+                                    <td>₹85</td>
+                                    <td>0%</td>
+                                    <td>₹4,250</td>
+                                    <td>18%</td>
+                                    <td>₹765</td>
+                                    <td>₹5,015</td>
+                                    <td>₹5,015</td>
+                                </tr>
+                                <tr>
+                                    <td>3</td>
+                                    <td>Switchboard</td>
+                                    <td>8536</td>
+                                    <td>2</td>
+                                    <td>pcs</td>
+                                    <td>₹2,500</td>
+                                    <td>10%</td>
+                                    <td>₹4,500</td>
+                                    <td>18%</td>
+                                    <td>₹810</td>
+                                    <td>₹5,310</td>
+                                    <td>₹5,310</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="invoice-highlights">
+                    <div class="highlight-card">
+                        <p class="highlight-label">This month</p>
+                        <h3>₹37,150</h3>
+                        <p>Revenue expected from invoices.</p>
+                    </div>
+                    <div class="highlight-card">
+                        <p class="highlight-label">Recipients</p>
+                        <h3>9 clients</h3>
+                        <p>Invoices sent to active clients.</p>
+                    </div>
+                    <div class="highlight-card">
+                        <p class="highlight-label">Payment Rate</p>
+                        <h3>67%</h3>
+                        <p>Invoices paid on time.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Accounts & Finance Page -->
+            <div class="accounts-page" id="accountsContent" style="display: none;">
+                <div class="billing-topbar">
+                    <div>
+                        <p class="section-label">Accounts & Finance</p>
+                        <h2>Financial management</h2>
+                        <p class="section-description">Monitor financial performance, manage ledgers, and track profitability.</p>
+                    </div>
+                    <div class="accounts-actions">
+                        <button class="secondary-btn" id="viewDetailsBtn">View Details</button>
+                        <button class="secondary-btn" id="exportLedgerBtn">Export Ledger</button>
+                        <button class="primary-btn" id="refreshDataBtn">Refresh Data</button>
+                    </div>
+                </div>
+
+                <div class="billing-summary-grid">
+                    <div class="summary-card">
+                        <span class="summary-label">Total Revenue</span>
+                        <strong>₹168,450</strong>
+                        <span class="summary-meta">+12.5% vs last month</span>
+                    </div>
+                    <div class="summary-card">
+                        <span class="summary-label">Total Expenses</span>
+                        <strong>₹142,300</strong>
+                        <span class="summary-meta">+8.2% vs last month</span>
+                    </div>
+                    <div class="summary-card">
+                        <span class="summary-label">Net Profit</span>
+                        <strong class="net-profit-value">₹26,150</strong>
+                        <span class="summary-meta">+18.7% vs last month</span>
+                    </div>
+                    <div class="summary-card">
+                        <span class="summary-label">Cash Flow</span>
+                        <strong>₹34,200</strong>
+                        <span class="summary-meta">Positive this month</span>
+                    </div>
+                </div>
+
+                <div class="accounts-charts">
+                    <div class="chart-container">
+                        <div class="chart-header">
+                            <i class="fas fa-chart-line chart-icon"></i>
+                            <h3>Profit & Loss Overview</h3>
+                        </div>
+                        <div class="chart-area">
+                            <div class="chart-placeholder">
+                                <i class="fas fa-chart-bar"></i>
+                                <p>Profit & Loss chart will be displayed here</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="chart-container">
+                        <div class="chart-header">
+                            <i class="fas fa-pie-chart chart-icon"></i>
+                            <h3>Expense Breakdown</h3>
+                        </div>
+                        <div class="chart-area">
+                            <div class="chart-placeholder">
+                                <i class="fas fa-chart-pie"></i>
+                                <p>Expense breakdown chart will be displayed here</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accounts-transactions">
+                    <div class="invoice-table-header">
+                        <h3>Recent Transactions</h3>
+                        <span>Latest financial transactions and entries</span>
+                    </div>
+                    <table class="invoice-table">
+                        <thead>
+                            <tr>
+                                <th>Date</th>
+                                <th>Description</th>
+                                <th>Type</th>
+                                <th>Amount</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Apr 15, 2026</td>
+                                <td>Invoice Payment - Tirth Builders</td>
+                                <td><span class="transaction-type income">Income</span></td>
+                                <td>₹12,800</td>
+                                <td><span class="status-pill paid">Completed</span></td>
+                            </tr>
+                            <tr>
+                                <td>Apr 14, 2026</td>
+                                <td>Material Purchase - Copper Wire</td>
+                                <td><span class="transaction-type expense">Expense</span></td>
+                                <td>₹4,250</td>
+                                <td><span class="status-pill paid">Completed</span></td>
+                            </tr>
+                            <tr>
+                                <td>Apr 12, 2026</td>
+                                <td>Labor Payment - Monthly Salary</td>
+                                <td><span class="transaction-type expense">Expense</span></td>
+                                <td>₹8,500</td>
+                                <td><span class="status-pill paid">Completed</span></td>
+                            </tr>
+                            <tr>
+                                <td>Apr 10, 2026</td>
+                                <td>Equipment Maintenance</td>
+                                <td><span class="transaction-type expense">Expense</span></td>
+                                <td>₹2,100</td>
+                                <td><span class="status-pill unpaid">Pending</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Expenses Page -->
+            <div class="expenses-page" id="expensesContent" style="display: none;">
+                <div class="billing-topbar">
+                    <div>
+                        <p class="section-label">Expense Management</p>
+                        <h2>Track expenses</h2>
+                        <p class="section-description">Track site expenses, materials, and miscellaneous costs.</p>
+                    </div>
+                    <button class="primary-btn" id="recordExpenseBtn">+ Record Expense</button>
+                </div>
+
+                <div class="chart-placeholder" style="height: 300px;">
+                    <i class="fas fa-receipt"></i>
+                    <p>No expenses recorded</p>
+                    <p>Start logging your expenses here.</p>
+                </div>
+            </div>
+
+            <!-- Inventory Page -->
+            <div class="inventory-page" id="inventoryContent" style="display: none;">
+                <div class="billing-topbar">
+                    <div>
+                        <p class="section-label">Central Inventory</p>
+                        <h2>Manage stock levels</h2>
+                        <p class="section-description">Manage stock levels, materials, and issue logs to sites.</p>
+                    </div>
+                    <button class="primary-btn" id="addNewMaterialBtn">+ Add New Material</button>
+                </div>
+
+                <!-- Inventory Control Buttons -->
+                <div class="inventory-controls">
+                    <button class="inventory-btn active" data-view="current-stock">
+                        <i class="fas fa-boxes-stacked"></i>
+                        Current Stock
+                    </button>
+                    <button class="inventory-btn" data-view="transactions">
+                        <i class="fas fa-arrows-left-right"></i>
+                        Transaction In/Out
+                    </button>
+                    <button class="inventory-btn" data-view="issue-receive">
+                        <i class="fas fa-inbox"></i>
+                        Issue/Receive Item
+                    </button>
+                </div>
+
+                <!-- Current Stock View -->
+                <div class="inventory-view" id="currentStockView">
+                    <div class="invoice-table-card">
+                        <div class="invoice-table-header">
+                            <h3>Current Stock Levels</h3>
+                            <span>Real-time inventory status</span>
+                        </div>
+                        <table class="invoice-table">
+                            <thead>
+                                <tr>
+                                    <th>Item Name</th>
+                                    <th>Category</th>
+                                    <th>Stock</th>
+                                    <th>Unit</th>
+                                    <th>Location</th>
+                                    <th>Unit Rate (₹)</th>
+                                    <th>Total Value (₹)</th>
+                                    <th></th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>2.5 sqmm Copper Wire</strong></td>
+                                    <td><span class="item-badge">Cables</span></td>
+                                    <td><span class="stock-value high">250</span></td>
+                                    <td>Coil</td>
+                                    <td>Rack A</td>
+                                    <td>₹450</td>
+                                    <td><strong>₹1,12,500</strong></td>
+                                    <td><button class="table-action">Edit</button></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>LED Panel Light 36W</strong></td>
+                                    <td><span class="item-badge">Lighting</span></td>
+                                    <td><span class="stock-value low">8</span></td>
+                                    <td>Nos</td>
+                                    <td>Rack C</td>
+                                    <td>₹1,200</td>
+                                    <td><strong>₹9,600</strong></td>
+                                    <td><button class="table-action">Edit</button></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>MCB Single Pole 16A</strong></td>
+                                    <td><span class="item-badge">Switch Gear</span></td>
+                                    <td><span class="stock-value medium">45</span></td>
+                                    <td>Nos</td>
+                                    <td>Rack B</td>
+                                    <td>₹85</td>
+                                    <td><strong>₹3,825</strong></td>
+                                    <td><button class="table-action">Edit</button></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Switchboard 8x8 Double Door</strong></td>
+                                    <td><span class="item-badge">Switchboards</span></td>
+                                    <td><span class="stock-value critical">2</span></td>
+                                    <td>Nos</td>
+                                    <td>Rack D</td>
+                                    <td>₹2,500</td>
+                                    <td><strong>₹5,000</strong></td>
+                                    <td><button class="table-action">Edit</button></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Electrical Conduit 20mm</strong></td>
+                                    <td><span class="item-badge">Conduits</span></td>
+                                    <td><span class="stock-value high">180</span></td>
+                                    <td>Mtr</td>
+                                    <td>Rack E</td>
+                                    <td>₹25</td>
+                                    <td><strong>₹4,500</strong></td>
+                                    <td><button class="table-action">Edit</button></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Stock Summary -->
+                    <div class="stock-summary-grid">
+                        <div class="summary-card">
+                            <span class="summary-label">Total Items</span>
+                            <strong>47</strong>
+                            <span class="summary-meta">5 different materials</span>
+                        </div>
+                        <div class="summary-card">
+                            <span class="summary-label">Total Stock Value</span>
+                            <strong>₹1,35,425</strong>
+                            <span class="summary-meta">Across all locations</span>
+                        </div>
+                        <div class="summary-card">
+                            <span class="summary-label">Low Stock Items</span>
+                            <strong>2</strong>
+                            <span class="summary-meta">Below minimum alert</span>
+                        </div>
+                        <div class="summary-card">
+                            <span class="summary-label">Locations</span>
+                            <strong>5</strong>
+                            <span class="summary-meta">Storage racks in use</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Transactions View -->
+                <div class="inventory-view" id="transactionsView" style="display: none;">
+                    <div class="billing-controls" style="margin-bottom: 20px;">
+                        <label class="search-box" style="flex: 1; max-width: 100%;">
+                            <i class="fas fa-search"></i>
+                            <input type="text" placeholder="Search by item name, project, or transaction ID">
+                        </label>
+                    </div>
+
+                    <div class="invoice-table-card">
+                        <div class="invoice-table-header">
+                            <h3>Transaction History</h3>
+                            <span>All stock movements - In and Out</span>
+                        </div>
+                        <table class="invoice-table">
+                            <thead>
+                                <tr>
+                                    <th>Date</th>
+                                    <th>Item</th>
+                                    <th>Type</th>
+                                    <th>Qty</th>
+                                    <th>Unit</th>
+                                    <th>Site / Project</th>
+                                    <th>Reference</th>
+                                    <th></th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Apr 15, 2026</td>
+                                    <td><strong>2.5 sqmm Copper Wire</strong></td>
+                                    <td><span class="transaction-type green-transaction">Inbound</span></td>
+                                    <td>50</td>
+                                    <td>Coil</td>
+                                    <td>Stock Replenishment</td>
+                                    <td>PO-2026-004</td>
+                                    <td><button class="table-action">View</button></td>
+                                </tr>
+                                <tr>
+                                    <td>Apr 14, 2026</td>
+                                    <td><strong>LED Panel Light 36W</strong></td>
+                                    <td><span class="transaction-type red-transaction">Outbound</span></td>
+                                    <td>12</td>
+                                    <td>Nos</td>
+                                    <td>City Mall Renovation</td>
+                                    <td>INV-0016</td>
+                                    <td><button class="table-action">View</button></td>
+                                </tr>
+                                <tr>
+                                    <td>Apr 12, 2026</td>
+                                    <td><strong>MCB Single Pole 16A</strong></td>
+                                    <td><span class="transaction-type red-transaction">Outbound</span></td>
+                                    <td>20</td>
+                                    <td>Nos</td>
+                                    <td>Residential Rewiring</td>
+                                    <td>INV-0017</td>
+                                    <td><button class="table-action">View</button></td>
+                                </tr>
+                                <tr>
+                                    <td>Apr 10, 2026</td>
+                                    <td><strong>Electrical Conduit 20mm</strong></td>
+                                    <td><span class="transaction-type green-transaction">Inbound</span></td>
+                                    <td>100</td>
+                                    <td>Mtr</td>
+                                    <td>Stock Replenishment</td>
+                                    <td>PO-2026-003</td>
+                                    <td><button class="table-action">View</button></td>
+                                </tr>
+                                <tr>
+                                    <td>Apr 08, 2026</td>
+                                    <td><strong>Switchboard 8x8 Double Door</strong></td>
+                                    <td><span class="transaction-type red-transaction">Outbound</span></td>
+                                    <td>1</td>
+                                    <td>Nos</td>
+                                    <td>Kumar Enterprises</td>
+                                    <td>INV-0015</td>
+                                    <td><button class="table-action">View</button></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Issue/Receive View -->
+                <div class="inventory-view" id="issueReceiveView" style="display: none;">
+                    <div class="form-section">
+                        <h3>Issue or Receive Material</h3>
+                        <p class="form-description">Log material movement to/from sites and projects</p>
+                        
+                        <form class="material-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Transaction Type <span class="required">*</span></label>
+                                    <select required>
+                                        <option value="">Select type...</option>
+                                        <option value="outbound">Issue (Outbound)</option>
+                                        <option value="inbound">Receive (Inbound)</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label>Date <span class="required">*</span></label>
+                                    <input type="date" required>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Material Item <span class="required">*</span></label>
+                                    <select required>
+                                        <option value="">Select material...</option>
+                                        <option>2.5 sqmm Copper Wire</option>
+                                        <option>LED Panel Light 36W</option>
+                                        <option>MCB Single Pole 16A</option>
+                                        <option>Switchboard 8x8 Double Door</option>
+                                        <option>Electrical Conduit 20mm</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label>Quantity <span class="required">*</span></label>
+                                    <input type="number" placeholder="e.g., 50" min="1" required>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Site / Project <span class="required">*</span></label>
+                                    <input type="text" placeholder="e.g., City Mall Renovation" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Reference Number</label>
+                                    <input type="text" placeholder="e.g., INV-0016, PO-2026-004">
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group full-width">
+                                    <label>Notes / Remarks</label>
+                                    <textarea placeholder="Add any additional notes about this transaction..." rows="3"></textarea>
+                                </div>
+                            </div>
+
+                            <div class="form-actions">
+                                <button type="submit" class="primary-btn">Submit Transaction</button>
+                                <button type="reset" class="secondary-btn">Clear Form</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Add New Material Modal -->
+            <div class="modal" id="addMaterialModal" style="display: none;">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h2>Add New Material to Master List</h2>
+                        <button class="modal-close">&times;</button>
+                    </div>
+                    <div class="modal-body">
+                        <form class="material-form" id="addMaterialForm">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Item Name <span class="required">*</span></label>
+                                    <input type="text" placeholder="e.g., 2.5 sqmm Copper Wire" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Category <span class="required">*</span></label>
+                                    <input type="text" placeholder="e.g., Cables" required>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Unit <span class="required">*</span></label>
+                                    <select required>
+                                        <option value="">Select unit...</option>
+                                        <option>Coil</option>
+                                        <option>Mtr</option>
+                                        <option>Nos</option>
+                                        <option>Box</option>
+                                        <option>Bundle</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label>Location in Store <span class="required">*</span></label>
+                                    <input type="text" placeholder="e.g., Rack A" required>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Opening Stock <span class="required">*</span></label>
+                                    <input type="number" placeholder="0" min="0" value="0" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Min Alert Stock <span class="required">*</span></label>
+                                    <input type="number" placeholder="5" min="0" value="5" required>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group full-width">
+                                    <label>Unit Rate (₹) <span class="required">*</span></label>
+                                    <input type="number" placeholder="0.00" min="0" step="0.01" value="0.00" required>
+                                </div>
+                            </div>
+
+                            <div class="form-actions">
+                                <button type="submit" class="primary-btn">Add Material</button>
+                                <button type="button" class="secondary-btn" id="cancelAddMaterial">Cancel</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Users Page -->
+            <div class="users-page" id="usersContent" style="display: none;">
+                <div class="billing-topbar">
+                    <div>
+                        <p class="section-label">Users</p>
+                        <h2>User Management</h2>
+                        <p class="section-description">Manage system users and their role-based access</p>
+                    </div>
+                    <button class="primary-btn user-add-btn" id="addUserBtn">
+                        <i class="fas fa-plus"></i>
+                        Add User
+                    </button>
+                </div>
+
+                <div class="billing-summary-grid users-summary-grid">
+                    <div class="role-card">
+                        <div class="role-icon bg-purple"><i class="fas fa-user-shield"></i></div>
+                        <span>Admin</span>
+                        <strong>1</strong>
+                    </div>
+                    <div class="role-card">
+                        <div class="role-icon bg-blue"><i class="fas fa-user-tie"></i></div>
+                        <span>Accountant</span>
+                        <strong>1</strong>
+                    </div>
+                    <div class="role-card">
+                        <div class="role-icon bg-amber"><i class="fas fa-hard-hat"></i></div>
+                        <span>Site Engineer</span>
+                        <strong>1</strong>
+                    </div>
+                    <div class="role-card">
+                        <div class="role-icon bg-green"><i class="fas fa-user-check"></i></div>
+                        <span>Supervisor</span>
+                        <strong>1</strong>
+                    </div>
+                    <div class="role-card">
+                        <div class="role-icon bg-cyan"><i class="fas fa-user-clock"></i></div>
+                        <span>Client</span>
+                        <strong>1</strong>
+                    </div>
+                </div>
+
+                <div class="system-users-panel">
+                    <div class="system-users-header">
+                        <div class="system-users-title">
+                            <div class="user-icon bg-blue"><i class="fas fa-users-cog"></i></div>
+                            <div>
+                                <h3>System Users</h3>
+                                <p>Search users and manage access easily.</p>
+                            </div>
+                        </div>
+                        <label class="search-box user-search-box">
+                            <i class="fas fa-search"></i>
+                            <input id="userSearchInput" type="text" placeholder="Search users...">
+                        </label>
+                    </div>
+
+                    <div class="table-scroll">
+                        <table class="users-table" id="usersTable">
+                            <thead>
+                                <tr>
+                                    <th>Name</th>
+                                    <th>Email</th>
+                                    <th>Role</th>
+                                    <th>Status</th>
+                                    <th>Last Login</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Admin User</td>
+                                    <td>admin@gpm-dms.com</td>
+                                    <td>Admin</td>
+                                    <td><span class="status-pill active">Active</span></td>
+                                    <td>26/3/2026</td>
+                                    <td><button class="table-action">Edit</button></td>
+                                </tr>
+                                <tr>
+                                    <td>Rekha Sharma</td>
+                                    <td>rekha@gpm-dms.com</td>
+                                    <td>Accountant</td>
+                                    <td><span class="status-pill active">Active</span></td>
+                                    <td>26/3/2026</td>
+                                    <td><button class="table-action">Edit</button></td>
+                                </tr>
+                                <tr>
+                                    <td>Rajesh Kumar</td>
+                                    <td>rajesh@gpm-dms.com</td>
+                                    <td>Site Engineer</td>
+                                    <td><span class="status-pill active">Active</span></td>
+                                    <td>Never</td>
+                                    <td><button class="table-action">Edit</button></td>
+                                </tr>
+                                <tr>
+                                    <td>Prakash Nair</td>
+                                    <td>prakash@gpm-dms.com</td>
+                                    <td>Supervisor</td>
+                                    <td><span class="status-pill active">Active</span></td>
+                                    <td>Never</td>
+                                    <td><button class="table-action">Edit</button></td>
+                                </tr>
+                                <tr>
+                                    <td>MIAL Client</td>
+                                    <td>mial@client.com</td>
+                                    <td>Client</td>
+                                    <td><span class="status-pill active">Active</span></td>
+                                    <td>Never</td>
+                                    <td><button class="table-action">Edit</button></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Coming Soon Page -->
+            <div class="coming-soon" id="comingSoonContent" style="display: none;">
+                <h2>Coming Soon</h2>
+                <p id="comingSoonText">This section is under development</p>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
